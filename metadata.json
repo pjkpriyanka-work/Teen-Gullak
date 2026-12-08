@@ -1,0 +1,6 @@
+{
+  "name": "Gullak",
+  "description": "A teen-friendly personal finance companion for Indian teenagers to track pocket money, save with digital Gullaks, set goals, and build healthy money habits.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
